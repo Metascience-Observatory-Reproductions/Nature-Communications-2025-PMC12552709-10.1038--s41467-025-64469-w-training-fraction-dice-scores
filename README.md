@@ -11,6 +11,10 @@
 
 Chen Y., Gao L., Gao Y., Wang R., Lian J., Meng X., Duan Y., Chai L., Han H., Cheng Z., Xie Z. "Modality-projection universal model for comprehensive full-body medical imaging segmentation." *Nature Communications* 2025; 16: 9423. [doi:10.1038/s41467-025-64469-w](https://doi.org/10.1038/s41467-025-64469-w) · [Europe PMC](https://europepmc.org/article/PMC/PMC12552709).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The Source Data workbook (`41467_2025_64469_MOESM4_ESM.xlsx`) has a sheet `ExtendedDataFig9` with 91 structure names in column A and eight columns headed 0.3, 0.5, 0.7, 0.8, 0.85, 0.9, 0.95 and 1. `fig9_training_fraction.csv` transcribes it. 727 cells are stored as text with 15-17 significant digits and one (B26, 'autochthon left', 0.3) as a number.
@@ -144,7 +148,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "Zhaoheng Xie discloses support for the research of this work from the Natural Science Foundation of China (62394311 [Z.X.], 62394310 [Z.X.]), Beijing Natural Science Foundation (Z210008 [Z.X.]), National Biomedical Imaging Facility Grant [Z.X.], and from the startup funds of Peking University Health Science Center [Z.X.]. Rui Wang discloses support for the research of this work from the Youth Fund of the National Natural Science Foundation of China (62301245 [R.W.]) and from the Guangdong Basic and Applied Basic Research Foundation (2022A1515110674 [R.W.]). Xiangxi Meng discloses support for this work from Peking University Clinical Medicine Plus X - Young Scholars Project."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
